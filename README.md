@@ -85,7 +85,7 @@ The files are the versions in use at the end of the analysis; each earlier versi
 
 ## Use of a large language model
 
-The analysis code, figures and manuscript text were produced with Claude (Anthropic) under the authors' direction, as described in the article's Methods.
+The analysis code, and results were produced with the help of Claude (Anthropic) under the authors' direction, as described in the article's Methods.
 
 ## License and citation
 
