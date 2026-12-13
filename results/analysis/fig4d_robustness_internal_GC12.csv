@@ -1,0 +1,9 @@
+setting,dGC12_internal,z,group
+"All families (1,200)",0.027286,46.5591,main
+Random half 1 (600),0.027162,46.150063,half
+Random half 2 (600),0.0274,28.8917,half
+"Half 1, broad null",0.029034,46.91277,null
+Shark root (300),0.028737,23.653845,root
+Midpoint root (300),0.022148,29.330441,root
+Gamma rates (78),0.02608,9.000696,model
+Free-rate model (78),0.02631,10.042828,model

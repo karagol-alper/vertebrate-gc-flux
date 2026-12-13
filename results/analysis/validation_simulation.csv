@@ -1,0 +1,5 @@
+scenario,mean_substitutions,slope_A_on_psi,slope_sd,median_r_Tv_psi,exceed_B_pct,exceed_Bcomp_pct,exceed_Bcyc_pct,manuscript_slope,manuscript_Bcomp_pct,manuscript_Bcyc_pct
+RS,6415,0.01,0.05,0.01,0.0,0.0,5.0,0.0,6.0,2.5
+RN,6635,-0.04,0.07,0.01,65.0,75.0,5.0,-0.03,65.0,3.0
+NS,6662,0.68,0.05,0.04,100.0,0.0,100.0,0.67,4.0,100.0
+NR,6399,0.67,0.04,-0.02,100.0,5.0,100.0,0.66,5.5,100.0

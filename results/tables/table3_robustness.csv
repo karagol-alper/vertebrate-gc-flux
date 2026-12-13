@@ -1,0 +1,9 @@
+setting,n_fam,dGC12,z_GC12,dGC12_perp,dTv_perp,z_Tv_perp,rho_humanGC,r_lineage_vs_comparator
+"Reference: R2-split, shark root, JTT+F+G4",1200,0.027286,46.5591,0.027138,0.001358,12.8053,0.3697,
+Random half 1,600,0.027162,46.1501,0.026734,0.001093,7.2036,0.379,0.995
+Random half 2,600,0.02743,28.8917,0.0275,0.0016,9.114,0.3584,0.996
+"Half 1, null profiles with 10 pseudocounts",600,0.029034,46.9128,0.027802,0.000456,2.8477,0.3268,0.999
+"Shark root, 300 random families",300,0.028737,23.6538,0.028649,0.001492,5.4104,0.4302,
+"Midpoint root, same 300 families",300,0.022148,29.3304,0.022843,0.001851,11.7136,0.4147,0.983
+"JTT+F+G4, 78 random families",78,0.02608,9.0007,0.026024,0.001375,3.6704,0.2963,
+"JTT+F+R4, same 78 families",78,0.02631,10.0428,0.026347,0.001474,3.1913,0.29,0.998
