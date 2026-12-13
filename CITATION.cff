@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Code and results for: Local GC landscapes set the direction of amino-acid change across vertebrate proteomes"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: "Karagöl"
+    given-names: "Alper"
+    orcid: "https://orcid.org/0009-0001-7864-0732"
+    email: "akaragol@mit.edu"
+  - family-names: "Karagöl"
+    given-names: "Taner"
+keywords:
+  - molecular evolution
+  - amino-acid composition
+  - GC-biased gene conversion
+  - substitution asymmetry
+  - vertebrates

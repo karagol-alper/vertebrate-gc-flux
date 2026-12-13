@@ -1,0 +1,163 @@
+{
+ "aln_dir": "{WORKDIR}/.cache/aln",
+ "fit_dir": "{WORKDIR}/.cache/fit_R4",
+ "count_dir": "{WORKDIR}/.cache/counts_S4",
+ "clades": [
+  [
+   1,
+   [
+    "hsapiens",
+    "mmulatta",
+    "cjacchus",
+    "mmurinus",
+    "mmusculus",
+    "rnorvegicus",
+    "cporcellus",
+    "ocuniculus",
+    "clfamiliaris",
+    "btaurus",
+    "sscrofa",
+    "ecaballus",
+    "mlucifugus",
+    "lafricana",
+    "dnovemcinctus",
+    "mdomestica",
+    "oanatinus"
+   ]
+  ],
+  [
+   2,
+   [
+    "ggallus",
+    "applatyrhynchos",
+    "tguttata",
+    "pmajor",
+    "acchrysaetos"
+   ]
+  ],
+  [
+   3,
+   [
+    "cpbellii",
+    "psinensis",
+    "cporosus"
+   ]
+  ],
+  [
+   4,
+   [
+    "acarolinensis",
+    "pmuralis",
+    "nnaja"
+   ]
+  ],
+  [
+   5,
+   [
+    "xtropicalis",
+    "lleishanense"
+   ]
+  ],
+  [
+   6,
+   [
+    "drerio",
+    "charengus",
+    "elucius",
+    "olatipes",
+    "gaculeatus",
+    "trubripes"
+   ]
+  ]
+ ],
+ "R": 10,
+ "R2": 10,
+ "seed": 20261211,
+ "matrix": "{MATRIX}",
+ "model": "JTT+F+R4",
+ "families": [
+  "ENSG00000007341",
+  "ENSG00000116544",
+  "ENSG00000171552",
+  "ENSG00000183579",
+  "ENSG00000169635",
+  "ENSG00000164756",
+  "ENSG00000141873",
+  "ENSG00000121753",
+  "ENSG00000205423",
+  "ENSG00000104497",
+  "ENSG00000150054",
+  "ENSG00000102385",
+  "ENSG00000072657",
+  "ENSG00000196396",
+  "ENSG00000107566",
+  "ENSG00000213672",
+  "ENSG00000165996",
+  "ENSG00000165006",
+  "ENSG00000031081",
+  "ENSG00000100280",
+  "ENSG00000088356",
+  "ENSG00000111490",
+  "ENSG00000143643",
+  "ENSG00000119509",
+  "ENSG00000000460",
+  "ENSG00000152944",
+  "ENSG00000074356",
+  "ENSG00000121152",
+  "ENSG00000109111",
+  "ENSG00000152766",
+  "ENSG00000196968",
+  "ENSG00000196365",
+  "ENSG00000075391",
+  "ENSG00000124688",
+  "ENSG00000177885",
+  "ENSG00000005108",
+  "ENSG00000160325",
+  "ENSG00000170876",
+  "ENSG00000197142",
+  "ENSG00000144290",
+  "ENSG00000198513",
+  "ENSG00000180098",
+  "ENSG00000011465",
+  "ENSG00000179152",
+  "ENSG00000115421",
+  "ENSG00000154845",
+  "ENSG00000214595",
+  "ENSG00000120756",
+  "ENSG00000162878",
+  "ENSG00000186063",
+  "ENSG00000158987",
+  "ENSG00000151693",
+  "ENSG00000113522",
+  "ENSG00000170961",
+  "ENSG00000169371",
+  "ENSG00000131873",
+  "ENSG00000134313",
+  "ENSG00000131368",
+  "ENSG00000157764",
+  "ENSG00000144840",
+  "ENSG00000147592",
+  "ENSG00000183864",
+  "ENSG00000180801",
+  "ENSG00000163219",
+  "ENSG00000273899",
+  "ENSG00000256269",
+  "ENSG00000161057",
+  "ENSG00000136937",
+  "ENSG00000100433",
+  "ENSG00000118579",
+  "ENSG00000170522",
+  "ENSG00000157856",
+  "ENSG00000091137",
+  "ENSG00000120832",
+  "ENSG00000197563",
+  "ENSG00000197852",
+  "ENSG00000148218",
+  "ENSG00000101400"
+ ],
+ "nulls": [
+  "R2"
+ ],
+ "r2_split": true,
+ "r2_pseudo": 1.0
+}

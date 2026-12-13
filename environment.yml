@@ -1,0 +1,14 @@
+name: vertebrate-gc-flux
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - numpy=2.5.3
+  - scipy=1.18.1
+  - pandas=3.0.5
+  - matplotlib=3.11.2
+  - iqtree=2.3.6
+  - mafft=7.526
+  - prequal=1.02
+  - paml=4.10.10
